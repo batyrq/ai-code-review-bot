@@ -1,0 +1,12 @@
+{
+  "name": "ai-code-review-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/review.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^20.0.0",
+    "node-fetch": "^3.0.0"
+  }
+}
